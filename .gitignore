@@ -1,4 +1,9 @@
 *.ovpn
+*.zip
+*.wav
+*.jpg
+*.png
+*/nubilum_2/
 .ipynb_checkpoints
 __pycache__
 hack-the-box/Sherlocks/Mft2Csv_2023-11-26_23-41-43/Mft2Csv_2023-11-26_23-46-47/Mft-All-I30-Entries.csv
