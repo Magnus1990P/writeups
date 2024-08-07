@@ -1,8 +1,6 @@
 *.ovpn
 *.zip
 *.wav
-*.jpg
-*.png
 hack-the-box/Sherlocks/nubilum_2/
 hack-the-box/Sherlocks/Nubilium_2/
 .ipynb_checkpoints
